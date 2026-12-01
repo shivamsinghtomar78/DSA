@@ -190,6 +190,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0007-reverse-integer](https://github.com/shivamsinghtomar78/DSA/tree/master/0007-reverse-integer) |
+| [0009-palindrome-number](https://github.com/shivamsinghtomar78/DSA/tree/master/0009-palindrome-number) |
 | [0070-climbing-stairs](https://github.com/shivamsinghtomar78/DSA/tree/master/0070-climbing-stairs) |
 | [0368-largest-divisible-subset](https://github.com/shivamsinghtomar78/DSA/tree/master/0368-largest-divisible-subset) |
 | [0509-fibonacci-number](https://github.com/shivamsinghtomar78/DSA/tree/master/0509-fibonacci-number) |
