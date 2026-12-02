@@ -5,10 +5,10 @@ public:
         int n=goal.length();
         if(m!=n) return false;
 
-        for(int i=1;i<=m;i++){
-            rotate(begin(s),begin(s)+1,end(s));
-            if(s==goal) return true ;
+        if((s+s).find(goal)!=string::npos){
+            return true;
         }
+
 
         return false;
         
