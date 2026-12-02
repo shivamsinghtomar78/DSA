@@ -66,6 +66,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0141-linked-list-cycle](https://github.com/shivamsinghtomar78/DSA/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/shivamsinghtomar78/DSA/tree/master/0142-linked-list-cycle-ii) |
 | [0160-intersection-of-two-linked-lists](https://github.com/shivamsinghtomar78/DSA/tree/master/0160-intersection-of-two-linked-lists) |
+| [0205-isomorphic-strings](https://github.com/shivamsinghtomar78/DSA/tree/master/0205-isomorphic-strings) |
 | [1048-longest-string-chain](https://github.com/shivamsinghtomar78/DSA/tree/master/1048-longest-string-chain) |
 | [1497-check-if-array-pairs-are-divisible-by-k](https://github.com/shivamsinghtomar78/DSA/tree/master/1497-check-if-array-pairs-are-divisible-by-k) |
 | [1814-count-nice-pairs-in-an-array](https://github.com/shivamsinghtomar78/DSA/tree/master/1814-count-nice-pairs-in-an-array) |
@@ -171,6 +172,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/shivamsinghtomar78/DSA/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0205-isomorphic-strings](https://github.com/shivamsinghtomar78/DSA/tree/master/0205-isomorphic-strings) |
 | [1048-longest-string-chain](https://github.com/shivamsinghtomar78/DSA/tree/master/1048-longest-string-chain) |
 | [2483-minimum-penalty-for-a-shop](https://github.com/shivamsinghtomar78/DSA/tree/master/2483-minimum-penalty-for-a-shop) |
 ## Sliding Window
