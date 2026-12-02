@@ -173,6 +173,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/shivamsinghtomar78/DSA/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0205-isomorphic-strings](https://github.com/shivamsinghtomar78/DSA/tree/master/0205-isomorphic-strings) |
+| [0796-rotate-string](https://github.com/shivamsinghtomar78/DSA/tree/master/0796-rotate-string) |
 | [1048-longest-string-chain](https://github.com/shivamsinghtomar78/DSA/tree/master/1048-longest-string-chain) |
 | [2483-minimum-penalty-for-a-shop](https://github.com/shivamsinghtomar78/DSA/tree/master/2483-minimum-penalty-for-a-shop) |
 ## Sliding Window
@@ -255,4 +256,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0646-maximum-length-of-pair-chain](https://github.com/shivamsinghtomar78/DSA/tree/master/0646-maximum-length-of-pair-chain) |
+## String Matching
+|  |
+| ------- |
+| [0796-rotate-string](https://github.com/shivamsinghtomar78/DSA/tree/master/0796-rotate-string) |
 <!---LeetCode Topics End-->
