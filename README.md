@@ -28,6 +28,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0142-linked-list-cycle-ii](https://github.com/shivamsinghtomar78/DSA/tree/master/0142-linked-list-cycle-ii) |
 | [0148-sort-list](https://github.com/shivamsinghtomar78/DSA/tree/master/0148-sort-list) |
 | [0160-intersection-of-two-linked-lists](https://github.com/shivamsinghtomar78/DSA/tree/master/0160-intersection-of-two-linked-lists) |
+| [0189-rotate-array](https://github.com/shivamsinghtomar78/DSA/tree/master/0189-rotate-array) |
 | [0234-palindrome-linked-list](https://github.com/shivamsinghtomar78/DSA/tree/master/0234-palindrome-linked-list) |
 | [0658-find-k-closest-elements](https://github.com/shivamsinghtomar78/DSA/tree/master/0658-find-k-closest-elements) |
 | [1048-longest-string-chain](https://github.com/shivamsinghtomar78/DSA/tree/master/1048-longest-string-chain) |
@@ -38,6 +39,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0001-two-sum](https://github.com/shivamsinghtomar78/DSA/tree/master/0001-two-sum) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/shivamsinghtomar78/DSA/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
+| [0189-rotate-array](https://github.com/shivamsinghtomar78/DSA/tree/master/0189-rotate-array) |
 | [0198-house-robber](https://github.com/shivamsinghtomar78/DSA/tree/master/0198-house-robber) |
 | [0209-minimum-size-subarray-sum](https://github.com/shivamsinghtomar78/DSA/tree/master/0209-minimum-size-subarray-sum) |
 | [0213-house-robber-ii](https://github.com/shivamsinghtomar78/DSA/tree/master/0213-house-robber-ii) |
@@ -196,6 +198,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0007-reverse-integer](https://github.com/shivamsinghtomar78/DSA/tree/master/0007-reverse-integer) |
 | [0009-palindrome-number](https://github.com/shivamsinghtomar78/DSA/tree/master/0009-palindrome-number) |
 | [0070-climbing-stairs](https://github.com/shivamsinghtomar78/DSA/tree/master/0070-climbing-stairs) |
+| [0189-rotate-array](https://github.com/shivamsinghtomar78/DSA/tree/master/0189-rotate-array) |
 | [0368-largest-divisible-subset](https://github.com/shivamsinghtomar78/DSA/tree/master/0368-largest-divisible-subset) |
 | [0509-fibonacci-number](https://github.com/shivamsinghtomar78/DSA/tree/master/0509-fibonacci-number) |
 | [0973-k-closest-points-to-origin](https://github.com/shivamsinghtomar78/DSA/tree/master/0973-k-closest-points-to-origin) |
